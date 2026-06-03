@@ -1,10 +1,10 @@
-# 🏃 Habit Tracker API
+# Habit Tracker API
 
 A production-ready REST API for personal habit tracking with streaks, built with **Node.js + TypeScript + Express + MongoDB**.
 
 ---
 
-## 📦 Tech Stack
+##  Tech Stack
 
 | Area | Choice |
 |---|---|
@@ -18,7 +18,7 @@ A production-ready REST API for personal habit tracking with streaks, built with
 
 ---
 
-## 🚀 Setup & Installation
+##  Setup & Installation
 
 ### Prerequisites
 - Node.js >= 18
@@ -27,7 +27,7 @@ A production-ready REST API for personal habit tracking with streaks, built with
 ### 1. Clone & install
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/mayankDseu/habit-track.git
 cd habit-tracker-api
 npm install
 ```
@@ -66,16 +66,16 @@ This creates a demo user:
 npm test
 ```
 
-> ⚠️ Tests require a running MongoDB instance.
+>  Tests require a running MongoDB instance.
 
 ---
-## 📋 Swagger Docs
+##  Swagger Docs
 
 ### Base URL: `http://localhost:3000/api-docs`
 
 ---
 
-## 🔐 Authentication
+## Authentication
 
 All `/habits` routes require a JWT token.
 
@@ -90,7 +90,7 @@ Authorization: Bearer <your_token_here>
 
 ---
 
-## 📋 API Reference
+##  API Reference
 
 ### Base URL: `http://localhost:3000`
 
@@ -333,7 +333,7 @@ Get last 7 days of completion history + current streak.
 
 ---
 
-## 📊 Schema Design (MongoDB)
+##  Schema Design (MongoDB)
 
 ### User
 ```
@@ -377,7 +377,7 @@ Index: { habitId: 1, date: 1 } — unique
 
 ---
 
-## 🛡️ Rate Limiting
+##  Rate Limiting
 
 | Endpoint | Limit |
 |---|---|
@@ -388,7 +388,7 @@ Exceeding limits returns HTTP **429**.
 
 ---
 
-## ❌ Error Responses
+##  Error Responses
 
 All errors follow this format:
 
@@ -412,7 +412,7 @@ All errors follow this format:
 
 ---
 
-## 🧪 Testing with Postman
+##  Testing with Postman
 
 Import this collection order:
 1. `POST /auth/register` → copy token
@@ -424,13 +424,13 @@ Import this collection order:
 
 ---
 
-## ✨ Bonus Features Implemented
+##  Bonus Features Implemented
 
-- ✅ **Streak calculation** — consecutive days, resets if you miss a day
-- ✅ **Tags & filtering** — `GET /habits?tag=health`
-- ✅ **Reminder time** — stored in `HH:MM` format
-- ✅ **Pagination** — `?page=1&limit=10`
-- ✅ **Rate limiting** — 100 req/hr globally, 10 auth attempts / 15 min
-- ✅ **Full TypeScript** — strict mode
-- ✅ **Jest + Supertest tests** — auth & habit coverage
-- ✅ **Database seeder** — `npm run seed`
+-  **Streak calculation** — consecutive days, resets if you miss a day
+- **Tags & filtering** — `GET /habits?tag=health`
+-  **Reminder time** — stored in `HH:MM` format
+-  **Pagination** — `?page=1&limit=10`
+-  **Rate limiting** — 100 req/hr globally, 10 auth attempts / 15 min
+-  **Full TypeScript** — strict mode
+-  **Jest + Supertest tests** — auth & habit coverage
+-  **Database seeder** — `npm run seed`
